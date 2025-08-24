@@ -1,0 +1,8 @@
+{
+  "title": "Conditionals Demo",
+  "show_note": true,
+  "note": "Only show this note when show_note is true",
+  "intro": "Welcome to the demo.\nThis second line should appear on a new line."
+}
+
+

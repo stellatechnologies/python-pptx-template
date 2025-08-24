@@ -1,0 +1,4 @@
+python-pptx>=0.6.21
+Jinja2>=3.1
+lxml>=4.9
+

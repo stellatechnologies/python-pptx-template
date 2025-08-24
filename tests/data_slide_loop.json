@@ -1,0 +1,16 @@
+{
+  "slides": [
+    {
+      "title": "One",
+      "bullets": ["A", "B", "C"],
+      "image": "tests/templates/python.png"
+    },
+    {
+      "title": "Two",
+      "bullets": ["D"],
+      "image": "tests/templates/blueStar.png"
+    }
+  ]
+}
+
+

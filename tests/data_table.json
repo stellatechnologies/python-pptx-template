@@ -1,0 +1,10 @@
+{
+  "title": "Table Rows Demo",
+  "rows": [
+    { "name": "Product A", "qty": 120, "price": "$9.99" },
+    { "name": "Product B", "qty": 80, "price": "$12.50" },
+    { "name": "Services", "qty": 15, "price": "$1,200" }
+  ]
+}
+
+

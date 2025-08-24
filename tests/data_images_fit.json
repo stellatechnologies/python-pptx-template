@@ -1,0 +1,14 @@
+{
+  "slides": [
+    {
+      "title": "Logo Contain",
+      "image": "tests/templates/python.png"
+    },
+    {
+      "title": "Bottle Contain",
+      "image": "tests/templates/blueStar.png"
+    }
+  ]
+}
+
+

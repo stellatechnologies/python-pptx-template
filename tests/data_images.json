@@ -1,0 +1,14 @@
+{
+  "slides": [
+    {
+      "title": "Slide with Python Logo",
+      "image": "python-docx-template-master/tests/templates/blueStar.png"
+    },
+    {
+      "title": "Slide with Bottle Icon",
+      "image": "python-docx-template-master/tests/templates/bottle.png"
+    }
+  ]
+}
+
+
